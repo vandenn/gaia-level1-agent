@@ -15,3 +15,6 @@ run:
 
 run-one:
 	uv run app.py --test
+
+run-api:
+	uv run -m src.openai_api
